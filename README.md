@@ -7,13 +7,13 @@ every project.
 ## Included
 
 - Bun package management and scripts
-- Vite, React, and TypeScript
-- Biome formatting and linting
-- Vitest, Testing Library, and jsdom
+- Vite, React 19, and strict TypeScript
+- Biome formatting, import organization, and React/type-aware anti-slop linting
+- Vitest, Testing Library, and jsdom with automatic DOM and mock cleanup
 - Husky and lint-staged pre-commit checks
 - GitHub Actions validation
-- Claude hooks that enforce Bun, format and lint edits, and block Git hook bypasses
-- VS Code recommendations for Biome
+- Shared `AGENTS.md` anti-slop guidance (imported by `CLAUDE.md`) plus Claude Code and Codex hooks
+- VS Code recommendations and save actions for Biome
 
 ## Start a project
 
@@ -28,17 +28,17 @@ Open the local URL printed by Vite and start in [`src/App.tsx`](src/App.tsx).
 
 ## Commands
 
-| Command | Purpose |
-| --- | --- |
-| `bun dev` | Start the Vite development server |
-| `bun run build` | Type-check and create a production build |
-| `bun run preview` | Preview the production build |
-| `bun run typecheck` | Run TypeScript checks |
-| `bun run lint` | Check formatting, imports, and lint rules |
-| `bun run format` | Apply Biome formatting and safe fixes |
-| `bun test` | Run tests in watch mode |
-| `bun run test:run` | Run tests once |
-| `bun run validate` | Run all required checks |
+| Command             | Purpose                                                        |
+| ------------------- | -------------------------------------------------------------- |
+| `bun dev`           | Start the Vite development server                              |
+| `bun run build`     | Type-check and create a production build                       |
+| `bun run preview`   | Preview the production build                                   |
+| `bun run typecheck` | Run TypeScript checks                                          |
+| `bun run lint`      | Check formatting, imports, and lint rules                      |
+| `bun run format`    | Apply Biome formatting and safe fixes                          |
+| `bun run test`      | Run Vitest in watch mode (do not use `bun test`)               |
+| `bun run test:run`  | Run Vitest once                                                |
+| `bun run validate`  | Run all required checks (`lint`, `typecheck`, `test`, `build`) |
 
 ## Customize
 

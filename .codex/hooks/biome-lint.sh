@@ -26,9 +26,10 @@ if [ "$SHOULD_RUN" != "yes" ]; then
   exit 0
 fi
 
-cd "${CLAUDE_PROJECT_DIR:-$(pwd)}"
+PROJECT_ROOT="${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}"
+cd "$PROJECT_ROOT"
 export PATH="$HOME/.bun/bin:$PATH"
-LINT_OUTPUT=$(bunx biome lint --no-errors-on-unmatched "$FILE_PATH" 2>&1) && LINT_EXIT=0 || LINT_EXIT=$?
+LINT_OUTPUT=$(bunx biome check --no-errors-on-unmatched "$FILE_PATH" 2>&1) && LINT_EXIT=0 || LINT_EXIT=$?
 
 if echo "$LINT_OUTPUT" | grep -qE "No files were processed|were provided but ignored"; then
   echo '{}'

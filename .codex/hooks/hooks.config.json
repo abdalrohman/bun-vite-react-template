@@ -61,6 +61,19 @@
   },
   "biomeLint": {
     "enabled": true,
-    "extensions": [".ts", ".tsx", ".js", ".jsx", ".json", ".jsonc", ".css"]
+    "extensions": [
+      ".ts",
+      ".tsx",
+      ".js",
+      ".jsx",
+      ".mjs",
+      ".cjs",
+      ".mts",
+      ".cts",
+      ".json",
+      ".jsonc",
+      ".css",
+      ".html"
+    ]
   }
 }

@@ -6,11 +6,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash '/Users/jcospina/personal/bun-vite-react-template/.codex/hooks/enforce-package-manager.sh'"
+            "command": "bash .codex/hooks/enforce-package-manager.sh"
           },
           {
             "type": "command",
-            "command": "bash '/Users/jcospina/personal/bun-vite-react-template/.codex/hooks/block-no-verify.sh'"
+            "command": "bash .codex/hooks/block-no-verify.sh"
           }
         ]
       }
@@ -21,11 +21,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash '/Users/jcospina/personal/bun-vite-react-template/.codex/hooks/biome-format.sh'"
+            "command": "bash .codex/hooks/biome-format.sh"
           },
           {
             "type": "command",
-            "command": "bash '/Users/jcospina/personal/bun-vite-react-template/.codex/hooks/biome-lint.sh'"
+            "command": "bash .codex/hooks/biome-lint.sh"
           }
         ]
       }

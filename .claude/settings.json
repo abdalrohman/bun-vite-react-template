@@ -6,11 +6,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash .claude/hooks/enforce-package-manager.sh"
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/enforce-package-manager.sh\""
           },
           {
             "type": "command",
-            "command": "bash .claude/hooks/block-no-verify.sh"
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/block-no-verify.sh\""
           }
         ]
       }
@@ -21,11 +21,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash .claude/hooks/biome-format.sh"
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/biome-format.sh\""
           },
           {
             "type": "command",
-            "command": "bash .claude/hooks/biome-lint.sh"
+            "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/biome-lint.sh\""
           }
         ]
       }

@@ -26,7 +26,8 @@ if [ "$SHOULD_RUN" != "yes" ]; then
   exit 0
 fi
 
-cd "${CLAUDE_PROJECT_DIR:-$(pwd)}"
+PROJECT_ROOT="${CLAUDE_PROJECT_DIR:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}"
+cd "$PROJECT_ROOT"
 export PATH="$HOME/.bun/bin:$PATH"
-bunx biome format --write --no-errors-on-unmatched "$FILE_PATH" >/dev/null 2>&1 || true
+bunx biome check --write --no-errors-on-unmatched "$FILE_PATH" >/dev/null 2>&1 || true
 echo '{}'

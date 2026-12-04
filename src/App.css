@@ -69,12 +69,6 @@ button:active {
   transform: translateY(0);
 }
 
-button:focus-visible,
-a:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--accent) 40%, transparent);
-  outline-offset: 3px;
-}
-
 nav {
   display: flex;
   justify-content: center;
@@ -90,6 +84,12 @@ a {
 
 a:hover {
   color: var(--accent);
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
